@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rejoindre le club — Rotaract Club de Léogâne</title>
+    <meta
+      name="description"
+      content="Rejoignez le Rotaract Club de Léogâne : service, leadership et amitié."
+    />
+    <meta
+      name="keywords"
+      content="Rotaract Club de Léogâne, Rotaract Haïti, District 7020, leadership jeunesse, bénévolat, solidarité, éducation, santé"
+    />
+    <meta property="og:title" content="Rejoindre le club — Rotaract Club de Léogâne" />
+    <meta
+      property="og:description"
+      content="Rejoignez le Rotaract Club de Léogâne : service, leadership et amitié."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="assets/icons/logo_roue.png"  />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="rejoindre">
+    <a class="skip" href="#main">Aller au contenu</a>
+    <header id="hd"></header>
+    <main id="main">
+      <section class="ph-hero">
+        <div class="w">
+          <span class="k">Rejoindre</span>
+          <h1>Servir d'abord. Grandir ensemble.</h1>
+          <p class="lead" style="margin-top: 16px">
+            Le service à la communauté est au cœur du Rotaract.
+          </p>
+        </div>
+      </section>
+      <section>
+        <div class="w">
+          <div class="gr c2">
+            <div>
+              <h2>Pourquoi nous rejoindre</h2>
+              <p class="lead">
+                Le Rotaract est un mouvement de jeunes engagés : service communautaire, leadership,
+                développement personnel, camaraderie et réseau international.
+              </p>
+              <ul class="lead" style="margin-top: 16px; padding-left: 20px">
+                <li>Agir concrètement à Léogâne</li>
+                <li>Prendre des responsabilités</li>
+                <li>Développer ses compétences</li>
+                <li>Rencontrer d'autres jeunes et des Rotariens du District 7020</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="serif">Faites-nous signe</h3>
+              <form id="f" novalidate>
+                <div>
+                  <label for="nom">Nom complet *</label>
+                  <input id="nom" autocomplete="name" />
+                  <div class="er" id="e-nom"></div>
+                </div>
+                <div>
+                  <label for="mail">Courriel *</label>
+                  <input id="mail" type="email" autocomplete="email" />
+                  <div class="er" id="e-mail"></div>
+                </div>
+                <div>
+                  <label for="tel">Téléphone (facultatif)</label>
+                  <input id="tel" type="tel" autocomplete="tel" />
+                </div>
+                <div>
+                  <label for="type">Type de demande *</label>
+                  <select id="type">
+                    <option>Demande d'information</option>
+                    <option>Intérêt pour rejoindre le club</option>
+                    <option>Proposition de partenariat</option>
+                    <option>Collaboration communautaire</option>
+                    <option>Invitation à un événement</option>
+                    <option>Autre</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="sujet">Sujet *</label>
+                  <input id="sujet" />
+                  <div class="er" id="e-sujet"></div>
+                </div>
+                <div>
+                  <label for="msg">Message *</label>
+                  <textarea id="msg" rows="5"></textarea>
+                  <div class="er" id="e-msg"></div>
+                </div>
+                <button class="btn" id="sb" style="margin: 0">Envoyer</button>
+                <div id="st" role="status"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="ft"></footer>
+    <dialog id="lb">
+      <img id="li" alt="" />
+      <p id="lc"></p>
+      <div>
+        <button id="lp" aria-label="Précédente">‹</button>
+        <button id="lx">Fermer</button>
+        <button id="ln" aria-label="Suivante">›</button>
+      </div>
+    </dialog>
+    <button id="up" aria-label="Haut de page">↑</button>
+    <script src="data/bureau.js"></script>
+    <script src="data/evenements.js"></script>
+    <script src="data/galerie.js"></script>
+    <script src="data/informations-club.js"></script>
+    <script src="data/mandats.js"></script>
+    <script src="data/membres.js"></script>
+    <script src="data/projets.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/counter.js"></script>
+    <script src="js/timeline.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
