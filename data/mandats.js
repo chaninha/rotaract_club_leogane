@@ -15,7 +15,7 @@ DATA['mandats'] = [
  {
   id: '2016-2017',
   theme: 'Rotary Serving Humanity',
-  president: 'Matelaud SYLVAIN',
+  president: 'Matelaud SYLVIN',
   comite: [
     { nom: 'Donatelli PIERRE', fonction: 'Vice-Président' },
   ],
@@ -43,8 +43,12 @@ DATA['mandats'] = [
     id: '2017-2018',
     theme: "Rotary: Making a Difference",
     president:"Donatelli PIERRE" ,
-    comite: ["Hugo Enrique , Vice-Président"
-      ,"Wisbertcy Bazar - Trésorier","Ferdinand Mardoché De Joseph - Secrétaire","Etienne Alex Le Léoganais - Chef de Protocole"],
+    comite: [
+      {nom: 'Hugo Enrique', fonction: 'Vice-Président'},
+      {nom: 'Wisbertcy Bazar', fonction: 'Trésorier'},
+      {nom: 'Ferdinand Mardoché De Joseph', fonction: 'Secrétaire'},
+      {nom: 'Etienne Alex Le Léoganais', fonction: 'Chef de Protocole'}
+    ],
     projets: [],
     evenements: [],
     photos: [],
