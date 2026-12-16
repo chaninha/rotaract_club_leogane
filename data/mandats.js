@@ -30,11 +30,138 @@ DATA['mandats'] = [
     "Distribution d'aide dans six des treize sections communales de Léogâne, avec Food for the Poor et Magepa.",
   ],
   photos: [
-    'assets/images/img_rota_site/passation_2016/1.jpg',
-    'assets/images/img_rota_site/passation_2016/2.jpg',
-    'assets/images/img_rota_site/passation_2016/6.jpg',
-    'assets/images/img_rota_site/passation_2016/7.jpg',
-    'assets/images/img_rota_site/passation_2016/8.jpg',
+     {
+    src: 'assets/images/img_rota_site/passation_2016/1.jpg',
+    legende: 'Passation Rotary Club de Léogâne',
+    categorie: 'Passation Rotary 2016',
+  },
+  {
+    src:   'assets/images/img_rota_site/passation_2016/2.jpg',
+    legende: 'Passation Rotary Club de Léogâne',
+    categorie: 'Passation Rotary 2016',
+  },
+  {
+    src:   'assets/images/img_rota_site/passation_2016/6.jpg',
+    legende: 'Réunion du comité exécutif',
+    categorie: 'Réunion 2016-2017',
+  },
+  {
+    src:   'assets/images/img_rota_site/passation_2016/7.jpg',
+    legende: 'Passation Rotary Club de Léogâne',
+    categorie: 'Passation Rotary 2016',
+  },
+  {
+    src:   'assets/images/img_rota_site/passation_2016/8.jpg',
+    legende: 'Passation Rotary Club de Léogâne',
+    categorie: 'Passation Rotary 2016',
+  },
+  {
+    src:   'assets/images/img_rota_site/leo_sante_16/1.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+  {
+    src:   'assets/images/img_rota_site/leo_sante_16/2.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+  {
+    src:   'assets/images/img_rota_site/leo_sante_16/3.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+  {
+    src:   'assets/images/img_rota_site/leo_sante_16/4.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+{
+    src:   'assets/images/img_rota_site/leo_sante_16/5.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+  {
+    src:   'assets/images/img_rota_site/leo_sante_16/6.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/7.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/8.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/9.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/10.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/11.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/12.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/13.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/14.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/15.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
+  },
+   {
+    src:   'assets/images/img_rota_site/reunion_statutaire/1.jpg',
+    legende: ' Réunion ',
+    categorie: 'Réunion 2016-2017',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/2.jpg',
+    legende: 'Réunion ',
+    categorie: 'Réunion 2016-2017',
+  },
+   {
+    src:   'assets/images/img_rota_site/intronisation_2016/1.jpg',
+    legende: 'Intronisation de 22 premiers membres',
+    categorie: 'Jalon',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/2.jpg',
+    legende: 'Intronisation de 22 premiers membres',
+    categorie: 'Jalon',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/3.jpg',
+    legende: 'Intronisation de 22 premiers membres',
+    categorie: 'Jalon',
+  },
+   {
+    src:   'assets/images/img_rota_site/leo_sante_16/4.jpg',
+    legende: 'Intronisation de 22 premiers membres',
+    categorie: 'Jalon',
+  },
+ 
+    
   ],
   resume:
     'Malgré les difficultés sociopolitiques et économiques du pays, cette année témoigne de la détermination des membres à servir leur communauté et à faire grandir leur club.',

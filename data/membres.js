@@ -165,7 +165,7 @@ DATA['membres'] = [
     anneeIntronisation:""
   },
   {
-    nom: "Matelaud SYLVAIN",
+    nom: "Matelaud SYLVIN",
     photo: "assets/images/membres/quielida.jpg",
     posteActuel: "Membre",
     mandat: "2026-2027",
