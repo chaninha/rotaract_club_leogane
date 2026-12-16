@@ -49,4 +49,59 @@ DATA['galerie'] = [
     categorie: '30 jours',
     mandat: '2026-2027',
   },
+  {
+    src: 'assets/images/img_rota_site/30_jou/9.png',
+    legende: 'Jour 9',
+    categorie: '30 jours',
+    mandat: '2026-2027',
+  },
+  {
+    src: 'assets/images/img_rota_site/30_jou/10.png',
+    legende: 'Jour 10',
+    categorie: '30 jours',
+    mandat: '2026-2027',
+  },
+  {
+    src: 'assets/images/img_rota_site/30_jou/11.png',
+    legende: 'Jour 11',
+    categorie: '30 jours',
+    mandat: '2026-2027',
+  },
+  {
+    src: 'assets/images/img_rota_site/30_jou/12.png',
+    legende: 'Jour 12',
+    categorie: '30 jours',
+    mandat: '2026-2027',
+  },
+  {
+    src: 'assets/images/img_rota_site/30_jou/13.png',
+    legende: 'Jour 13',
+    categorie: '30 jours',
+    mandat: '2026-2027',
+  },
+  {
+    src: 'assets/images/img_rota_site/30_jou/14.png',
+    legende: 'Jour 14',
+    categorie: '30 jours',
+    mandat: '2026-2027',
+  },
+  {
+    src: 'assets/images/img_rota_site/30_jou/15.png',
+    legende: 'Jour 15',
+    categorie: '30 jours',
+    mandat: '2026-2027',
+  },
+  {
+    src: 'assets/images/img_rota_site/30_jou/16.png',
+    legende: 'Jour 16',
+    categorie: '30 jours',
+    mandat: '2026-2027',
+  },
+  {
+    src: 'assets/images/img_rota_site/30_jou/17.png',
+    legende: 'Jour 17',
+    categorie: '30 jours',
+    mandat: '2026-2027',
+  }
+  
 ];
