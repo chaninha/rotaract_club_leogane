@@ -91,14 +91,14 @@ DATA['mandats'] = [
     categorie: 'Léogâne en santé 2016',
   },
    {
-    src:   'assets/images/img_rota_site/leo_sante_16/8.jpg',
+    src:  'assets/images/img_rota_site/leo_sante_16/8.jpg',
     legende: 'Léogâne en santé 2016',
     categorie: 'Léogâne en santé 2016',
   },
    {
     src:   'assets/images/img_rota_site/leo_sante_16/9.jpg',
-    legende: 'Léogâne en santé 2016',
-    categorie: 'Léogâne en santé 2016',
+    legende: 'Réunion',
+    categorie: 'Réunion 2016-2017',
   },
    {
     src:   'assets/images/img_rota_site/leo_sante_16/10.jpg',
@@ -131,9 +131,9 @@ DATA['mandats'] = [
     categorie: 'Léogâne en santé 2016',
   },
    {
-    src:   'assets/images/img_rota_site/reunion_statutaire/1.jpg',
-    legende: ' Réunion ',
-    categorie: 'Réunion 2016-2017',
+    src:   'assets/images/img_rota_site/leo_sante_16/reunion_statutaire/1.jpg',
+    legende: 'Léogâne en santé 2016',
+    categorie: 'Léogâne en santé 2016',
   },
    {
     src:   'assets/images/img_rota_site/leo_sante_16/2.jpg',
@@ -146,17 +146,17 @@ DATA['mandats'] = [
     categorie: 'Jalon',
   },
    {
-    src:   'assets/images/img_rota_site/leo_sante_16/2.jpg',
+    src:   'assets/images/img_rota_site/intronisation_2016/2.jpg',
     legende: 'Intronisation de 22 premiers membres',
     categorie: 'Jalon',
   },
    {
-    src:   'assets/images/img_rota_site/leo_sante_16/3.jpg',
+    src:   'assets/images/img_rota_site/intronisation_2016/3.jpg',
     legende: 'Intronisation de 22 premiers membres',
     categorie: 'Jalon',
   },
    {
-    src:   'assets/images/img_rota_site/leo_sante_16/4.jpg',
+    src:   'assets/images/img_rota_site/intronisation_2016/4.jpg',
     legende: 'Intronisation de 22 premiers membres',
     categorie: 'Jalon',
   },
