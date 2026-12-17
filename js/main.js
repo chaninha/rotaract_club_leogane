@@ -128,18 +128,24 @@ const PAGES = {
     );
     draw('Tous');
   },
-    galerie(c, D) {
+      galerie(c, D) {
     const manuelles = D.galerie || [];
 
-    /* Photos des mandats (mandats.js) ajoutées automatiquement, sauf si déjà dans galerie.js */
+    /* Photos des mandats : acceptent un chemin simple ou un objet { src, legende, categorie } */
     const depuisMandats = (D.mandats || []).flatMap((m) =>
       (m.photos || [])
-        .filter((src) => !manuelles.some((g) => g.src === src))
-        .map((src) => ({ src, legende: `Mandat ${m.id}`, categorie: 'Mandats', mandat: m.id })),
+        .map((p) =>
+          typeof p === 'string'
+            ? { src: p, legende: `Mandat ${m.id}`, categorie: 'Mandats' }
+            : p,
+        )
+        .map((p) => ({ ...p, mandat: p.mandat || m.id, legende: p.legende || `Mandat ${m.id}` }))
+        .filter((p) => !manuelles.some((g) => g.src === p.src)),
     );
 
     Gallery.init([...manuelles, ...depuisMandats]);
   },
+    
   rejoindre(c) {
     Form.init(c);
   },

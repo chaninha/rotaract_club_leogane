@@ -54,10 +54,14 @@ const Timeline = {
               .join('')}</ul>`
           : '';
 
-      const photos =
+            const photos =
         Array.isArray(m.photos) && m.photos.length
           ? `<div class="gr c3">${m.photos
-              .map((p) => `<img src="${esc(p)}" alt="Mandat ${esc(m.id)}" loading="lazy">`)
+              .map((p) => {
+                const src = typeof p === 'string' ? p : p.src;
+                const legende = (typeof p === 'object' && p.legende) || `Mandat ${m.id}`;
+                return `<img src="${esc(src)}" alt="${esc(legende)}" title="${esc(legende)}" loading="lazy">`;
+              })
               .join('')}</div>`
           : '';
 
